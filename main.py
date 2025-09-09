@@ -12,6 +12,6 @@ message = "I LOVE YOU ."
 now = datetime.datetime.now()
 hour = now.hour
 minute = now.minute + 1  # Send 2 minutes from now
-
+ 
 # Step 4: Send the message
 kit.sendwhatmsg(phone_number, message, hour, minute)
