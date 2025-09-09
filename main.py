@@ -1,6 +1,7 @@
 import pywhatkit as kit
 import datetime
 
+
 # Step 1: Set the recipient's phone number (with country code)
 phone_number = "+212766263995"  # Replace with the actual number
 
